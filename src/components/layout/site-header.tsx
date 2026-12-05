@@ -12,7 +12,7 @@ export function SiteHeader() {
       <Container className="relative flex min-h-20 items-center justify-between gap-4 py-3">
         <Link href="/" className="flex items-center gap-3" aria-label="TheOpsLabs home">
           <Image
-            src="/images/theopslabs-logo.jpg"
+            src="/images/theopslabneon.png"
             alt="TheOpsLabs logo"
             width={170}
             height={52}

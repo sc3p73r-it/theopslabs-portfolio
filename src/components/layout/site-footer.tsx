@@ -22,7 +22,7 @@ export function SiteFooter() {
       <Container className="grid gap-10 py-14 md:grid-cols-2 xl:grid-cols-4">
         <div className="space-y-5">
           <Image
-            src="/images/theopslabs-logo.jpg"
+            src="/images/theopslabneon.png"
             alt="TheOpsLabs logo"
             width={170}
             height={52}

@@ -18,7 +18,7 @@ export function HeroSection() {
       <Container className="relative grid gap-12 py-20 lg:grid-cols-[1.1fr_0.9fr] lg:items-center lg:py-28">
         <div className="max-w-3xl">
           <p className="mb-5 inline-flex items-center rounded-full border border-white/15 bg-white/5 px-4 py-2 text-sm font-medium text-slate-200">
-            DevOps & Cloud Managed Services for Myanmar Businesses
+            DevOps & Cloud Managed Services
           </p>
           <h1 className="max-w-4xl text-4xl font-bold tracking-tight text-white sm:text-5xl lg:text-6xl">
             Build. Deploy. Scale.

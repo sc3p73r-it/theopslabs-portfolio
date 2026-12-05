@@ -47,6 +47,16 @@ export type SolutionSegment = {
   href: string;
 };
 
+export type SolutionDetail = {
+  slug: string;
+  name: string;
+  audience: string;
+  summary: string;
+  challenges: string[];
+  helps: string[];
+  recommendedServices: { label: string; href: string }[];
+};
+
 export type ProcessStep = {
   step: string;
   title: string;
