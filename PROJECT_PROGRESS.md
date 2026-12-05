@@ -2,7 +2,7 @@
 
 ## Current State
 - **Current phase:** Phase 6 — Business Pages
-- **Current task:** Contact page (`/contact`) completed and verified; Phase 6 business pages complete — awaiting explicit approval for next phase (Phase 7 or QA/polish)
+- **Current task:** Contact page complete; resources redirect to https://blog.vitaltechmyanmar.com added (approved). Awaiting explicit approval for next phase (Phase 7 or QA/polish)
 - **Date:** 2026-12-05
 - **Repo:** `/home/sc3pt3r/theopslabs-portfolio` (not a git repo)
 - **Stack (initialized):** Next.js 16.5.0 (App Router), React 19.2.5, TypeScript 6.0.3 (strict), Tailwind CSS 4.2.2, Lucide React 0.577.0, ESLint 9.39.4
