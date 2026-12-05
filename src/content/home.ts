@@ -167,7 +167,7 @@ export const processSteps: ProcessStep[] = [
   },
 ];
 
-export const featuredResources: ResourcePost[] = [
+export const featuredResources: Pick<ResourcePost, "slug" | "title" | "excerpt" | "category" | "publishedAt" | "readingTime" | "type">[] = [
   {
     slug: "ci-cd-pipeline-basics-for-growing-teams",
     title: "CI/CD Pipeline Basics for Growing Teams",

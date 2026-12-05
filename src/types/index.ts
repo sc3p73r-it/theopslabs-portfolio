@@ -63,6 +63,12 @@ export type ProcessStep = {
   description: string;
 };
 
+export type ResourceSection = {
+  heading: string;
+  paragraphs: string[];
+  bullets?: string[];
+};
+
 export type ResourcePost = {
   slug: string;
   title: string;
@@ -71,4 +77,26 @@ export type ResourcePost = {
   publishedAt: string;
   readingTime: string;
   type: "editorial";
+  sections: ResourceSection[];
+  relatedSlugs: string[];
+};
+
+export type PricingPlan = {
+  slug: string;
+  name: string;
+  priceUsdMonthly: number;
+  currencyLabel: string;
+  period: string;
+  target: string;
+  description: string;
+  supportHours: string;
+  inclusions: string[];
+  featured?: boolean;
+  ctaLabel: string;
+  ctaHref: string;
+};
+
+export type FaqItem = {
+  question: string;
+  answer: string;
 };
