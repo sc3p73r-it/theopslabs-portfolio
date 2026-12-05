@@ -21,7 +21,12 @@ export function FeaturedResourcesSection() {
           title="Practical knowledge for modern operations"
           description="Technical guides and editorial insights on DevOps, cloud, Linux, Kubernetes, and automation."
         />
-        <Link href="/resources" className="inline-flex items-center gap-2 text-sm font-semibold text-[#1685e8] hover:text-[#6736dc]">
+        <Link
+          href="https://blog.vitaltechmyanmar.com"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="inline-flex items-center gap-2 text-sm font-semibold text-[#1685e8] hover:text-[#6736dc]"
+        >
           View all resources
           <ArrowRight size={16} aria-hidden="true" />
         </Link>
@@ -31,7 +36,12 @@ export function FeaturedResourcesSection() {
           <article key={post.slug} className="flex h-full flex-col rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
             <p className="text-xs font-semibold uppercase tracking-[0.18em] text-[#1685e8]">{post.category}</p>
             <h3 className="mt-4 text-xl font-semibold leading-8 text-[#101c2d]">
-              <Link href={`/resources/${post.slug}`} className="hover:text-[#1685e8]">
+              <Link
+                href="https://blog.vitaltechmyanmar.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="hover:text-[#1685e8]"
+              >
                 {post.title}
               </Link>
             </h3>

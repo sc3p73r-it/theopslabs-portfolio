@@ -5,7 +5,7 @@ export const mainNavigation: NavItem[] = [
   { label: "Services", href: "/services" },
   { label: "Solutions", href: "/solutions" },
   { label: "Pricing", href: "/pricing" },
-  { label: "Resources", href: "/resources" },
+  { label: "Resources", href: "https://blog.vitaltechmyanmar.com" },
   { label: "About", href: "/about" },
   { label: "Contact", href: "/contact" },
 ];

@@ -41,14 +41,22 @@ export function SiteFooter() {
           </h2>
           <ul className="mt-4 space-y-3">
             {mainNavigation
-              .filter((item) => ["/about", "/contact", "/resources"].includes(item.href))
-              .map((item) => (
-                <li key={item.href}>
-                  <Link href={item.href} className="text-sm text-slate-300 hover:text-white">
-                    {item.label}
-                  </Link>
-                </li>
-              ))}
+              .filter((item) => ["/about", "/contact", "https://blog.vitaltechmyanmar.com"].includes(item.href))
+              .map((item) => {
+                const external = item.href.startsWith("http");
+                return (
+                  <li key={item.href}>
+                    <Link
+                      href={item.href}
+                      target={external ? "_blank" : undefined}
+                      rel={external ? "noopener noreferrer" : undefined}
+                      className="text-sm text-slate-300 hover:text-white"
+                    >
+                      {item.label}
+                    </Link>
+                  </li>
+                );
+              })}
           </ul>
         </div>
 

@@ -47,16 +47,21 @@ export function MobileNav({ items, ctaLabel, ctaHref }: MobileNavProps) {
             aria-label="Mobile primary"
             className="container-shell flex flex-col gap-1 py-4"
           >
-            {items.map((item) => (
-              <Link
-                key={item.href}
-                href={item.href}
-                onClick={() => setOpen(false)}
-                className="rounded-md px-2 py-3 text-base font-medium text-slate-100 hover:bg-white/5"
-              >
-                {item.label}
-              </Link>
-            ))}
+            {items.map((item) => {
+              const external = item.href.startsWith("http://") || item.href.startsWith("https://");
+              return (
+                <Link
+                  key={item.href}
+                  href={item.href}
+                  target={external ? "_blank" : undefined}
+                  rel={external ? "noopener noreferrer" : undefined}
+                  onClick={() => setOpen(false)}
+                  className="rounded-md px-2 py-3 text-base font-medium text-slate-100 hover:bg-white/5"
+                >
+                  {item.label}
+                </Link>
+              );
+            })}
             <Link
               href={ctaHref}
               onClick={() => setOpen(false)}
