@@ -44,7 +44,7 @@ export function PricingCard({ plan }: Props) {
           {plan.ctaLabel}
         </LinkButton>
       </div>
-      <p className="mt-4 text-xs text-slate-500">Indicative starting price. Final quote based on scope.</p>
+      <p className="mt-4 text-xs text-slate-500">Indicative starting price. Adjustable based on client infrastructure and scope.</p>
     </div>
   );
 }

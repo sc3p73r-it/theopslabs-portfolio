@@ -78,6 +78,7 @@ export const pricingExclusions = [
 
 export const pricingNotes = [
   "Prices shown are indicative starting prices and may vary based on scope, environment size, and service requirements.",
+  "Package scope and pricing can be adjusted based on your client infrastructure and operational needs.",
   "Custom enterprise quotations are available for larger or specialized environments.",
   "MMK quotations are available on request through configurable quote presentation.",
 ];
